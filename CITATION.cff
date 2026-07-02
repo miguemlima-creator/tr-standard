@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use or reference the Tr Standard, please cite it as below."
+title: "The Tr Standard: A Tamper-Resistant Rating for Personal AI Agents"
+version: 0.1.0
+date-released: 2026-07-02
+authors:
+  - family-names: "Marrero"
+    given-names: "Miguel"
+    affiliation: "Toma Management LLC"
+repository-code: "https://github.com/miguemlima-creator/tr-standard"
+license: MIT
+keywords:
+  - AI agents
+  - evaluation
+  - benchmark
+  - Elo
+  - Bradley-Terry
+  - anti-gaming
+  - Turing rating
